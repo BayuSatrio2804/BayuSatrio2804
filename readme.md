@@ -1,95 +1,69 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Hi+there!+%F0%9F%90%A7+I'm+Bayu+Satrio;Fullstack+%26+Backend+Developer;Tinkering+with+Golang%2C+JS%2C+%26+Python;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
-  </a>
-</div>
-
-###
-
-## 💫 About Me:
-Hi! I'm **Bayu Satrio**, a software developer enthusiastic about building modern web applications, scalable backend systems, and exploring new technologies.
-
-- 🔭 Currently tinkering with **Golang**, **JavaScript**, and **Python**.
-- 💡 Passionate about clean code, backend architecture, and problem-solving.
-- ⚡ Fun fact: Just here to learn, build cool things, and make coding fun!
-
-###
-
-## 💻 Tech Stack:
-
-<div align="center">
-
-#### 🌐 Languages & Frontend
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-#### ⚙️ Backend & Databases
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black)
-
-#### 🛠️ Tools & Environments
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
-</div>
-
-###
-
-## 📊 GitHub Stats:
-![](https://github-readme-stats-henna-three-17.vercel.app/api?username=BayuSatrio2804&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
-![](https://nirzak-streak-stats.vercel.app/?user=BayuSatrio2804&theme=tokyonight&hide_border=false)
-![](https://github-readme-stats-henna-three-17.vercel.app/api/top-langs/?username=BayuSatrio2804&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=BayuSatrio2804&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy-liart-one.vercel.app/?username=BayuSatrio2804&theme=tokyonight&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false" height="150" alt="trophy graph"  />
-</div>
-
-###
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/hero-dark.svg">
+  <img width="100%" alt="Bayu Satrio. I build Indonesian language models and the software that puts them to work. Illustration: a black cat in a wooden boat on the river in Banjarmasin." src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/hero-light.svg">
 </picture>
+</p>
 
-###
+I'm an Information Technology student at Telkom University, from Banjarmasin, a city built on rivers. I like the part of a project where a model has to become something people can open and use, so I work on both sides: training and evaluating it, then building the API and the interface around it.
 
-## 🐍 Contribution Snake:
+In October 2025 my team won second place at GEMASTIK XVIII, Indonesia's national student ICT competition, with a smart fermentation machine for coffee farmers.
+
+[Portfolio](https://portofolio-one-khaki-18.vercel.app) &nbsp; [LinkedIn](https://www.linkedin.com/in/muhammad-bayu-satrio-52826a2a5/)
+
+## Things I've built
+
+<img align="right" width="380" alt="The detector labels an Indonesian restaurant complaint as non-toxic with 95% confidence" src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/toxic.webp">
+
+### [Indonesian toxic speech detector](https://github.com/BayuSatrio2804/Indonesia-Toxic-Speech-Detector)
+
+Paste a sentence in Indonesian and it tells you whether it reads as toxic. I fine-tuned IndoBERTweet, set the decision threshold on validation data, and exported the model to ONNX so it runs on an ordinary CPU. Quantizing it shifted the probabilities too far, so it ships in full precision.
+
+[Model](https://github.com/BayuSatrio2804/Indonesia-Toxic-Speech-Detector) &nbsp; [API](https://github.com/BayuSatrio2804/HateSpeech-BE) &nbsp; [Interface](https://github.com/BayuSatrio2804/HateSpeech-FE)
+
+<br clear="both">
+
+<img align="right" width="380" alt="Two photos of ACETRA: the control box wired to its fermentation barrel, and the electronics inside" src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/acetra.webp">
+
+### ACETRA
+
+A machine that ferments coffee husks, which are usually thrown away, and reports pH, temperature, and gas readings through an ESP32 and Firebase. I handled the finances, hardware purchasing, and business plan. This is the project that placed second at GEMASTIK.
+
+<br clear="both">
+
+<img align="right" width="380" alt="Aerial photo of a ferry harbour from the PT Dutabahari Menara Line website" src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/dml.webp">
+
+### [PT Dutabahari Menara Line](https://landing-page-dml.vercel.app)
+
+The website for a Banjarmasin shipping company that has been running since 1988. Built with Next.js and Three.js, with Payload CMS and Postgres behind it so the company can publish its own articles.
+
+[Live site](https://landing-page-dml.vercel.app) &nbsp; [Code](https://github.com/BayuSatrio2804/LandingPageDml)
+
+<br clear="both">
+
+<img align="right" width="380" alt="The Bidanku page introducing a midwifery clinic and its services" src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/bidanku.webp">
+
+### [Bidanku](https://github.com/Xaverria30/bidanku)
+
+Medical records for midwifery clinics, covering antenatal care, family planning, deliveries, and immunization. On a team of four, I designed the database, wrote the due date calculations, and added an audit log that tracks changes to records.
+
+<br clear="both">
+
+<img align="right" width="380" alt="The DonasiKu page explaining how it connects donors with people who need goods" src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/donasiku.webp">
+
+### [DonasiKu](https://github.com/Mazkad12/DONASIKU-WEBPRO)
+
+A place to give away second-hand goods that still have life in them. Working in a team on React and Laravel, I built the landing page, donation tracking, and the chat between donors and recipients.
+
+<br clear="both">
+
+## What I work with
+
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/tools-dark.svg">
+  <img width="100%" alt="Four floating market boats loaded with tools. Models: Python, PyTorch, Hugging Face, ONNX. Interfaces: TypeScript, React, Next.js, Tailwind. Servers: FastAPI, Node.js, Laravel, Go. Data and deploy: MySQL, Postgres, Firebase, Docker." src="https://raw.githubusercontent.com/BayuSatrio2804/BayuSatrio2804/main/assets/tools-light.svg">
 </picture>
+</p>
 
-###
-
-## 💬 Dev Quote of the Day:
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=3000&color=7AA2F7&center=true&vCenter=true&width=650&lines=%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it's+bad.%22+-+Cory+House;%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22+-+John+Johnson;%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22+-+Kent+Beck;%22Simplicity+is+prerequisite+for+reliability.%22+-+Edsger+W.+Dijkstra" alt="Dev Quote" />
-  </a>
-</div>
-
-###
-
-## 📫 Connect with Me:
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bayusatrio0235@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BayuSatrio2804)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
-
-</div>
-
----
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=BayuSatrio2804&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
-
-<!-- Enhanced with Google Antigravity -->
+I'm open to internships and collaborations in AI, data, and applied software. [Message me on LinkedIn](https://www.linkedin.com/in/muhammad-bayu-satrio-52826a2a5/) and tell me what you're working on.
